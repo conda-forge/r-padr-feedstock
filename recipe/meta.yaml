@@ -3,7 +3,7 @@
 
 package:
   name: r-padr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7f6c516607908d8c0252e7f3f2a2fc4e69d2e0da8e1ad5122ba5a46047780cb8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
